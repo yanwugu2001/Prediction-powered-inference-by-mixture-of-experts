@@ -1,4 +1,6 @@
 # Prediction-Powered Inference by Mixture of Experts                                                                                                                      
+
+**[Revised experiments and numerical results](revision/)** include full-sample gating, power tuning, projection comparisons, median inference and real-data studies. The original notebooks remain available below.
                                                                                                                                                                             
   This is the code repository for the paper **"Prediction-Powered Inference by Mixture of Experts"**.                                                                       
                                                                                                                                                                             

@@ -1,0 +1,66 @@
+{
+  "datasets": [
+    {
+      "dataset": "california_housing",
+      "source_file": "california_housing.csv",
+      "sha256": "d77e47abf8adbf425f82dd80ebc02dc6a30dc6e9525fa1ee9076789647cba2bf",
+      "rows": 20640,
+      "auxiliary_rows": 5160,
+      "population_rows": 15480,
+      "population_mean": 2.0677188759689926,
+      "units": "100,000 USD",
+      "numerical_scale": 1.0,
+      "predictors": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude"
+      ],
+      "auxiliary_seed": 202612151,
+      "regions": [
+        "Latitude < 36 N",
+        "Latitude >= 36 N"
+      ]
+    },
+    {
+      "dataset": "bike_sharing",
+      "source_file": "bike_sharing.csv",
+      "sha256": "1985afd33710b71ec4170b06a3604b3cea1e15dd9e584c54f448f5374dcf8717",
+      "rows": 17379,
+      "auxiliary_rows": 4344,
+      "population_rows": 13035,
+      "population_mean": 190.27042577675488,
+      "units": "rentals per hour",
+      "numerical_scale": 100.0,
+      "predictors": [
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "auxiliary_seed": 202612152,
+      "regions": [
+        "Non-working day",
+        "Working day"
+      ]
+    }
+  ],
+  "n": 400,
+  "N": 2000,
+  "repetitions": 4000,
+  "versions": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  }
+}

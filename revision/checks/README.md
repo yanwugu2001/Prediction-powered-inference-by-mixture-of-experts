@@ -1,0 +1,3 @@
+# Full-sample revision
+
+Run python3 binary.py with NumPy in this directory. Each case file contains the truth and 5 by 5000 by 4 results in the method order of binary.csv. Entries are slope, width, coverage and joint acceptance. The joint column in the paper uses only the rectifier fit. The code uses sufficient cell counts on the exact six-point support. No replications are discarded. The eigenvalue safeguard and score residual checks are asserted. Run python3 gap.py for the two-expert median risk calculation. OLS.csv, comparison.csv and ratios.csv are the inputs for the SADA and quantile updates from the separate paired audit.

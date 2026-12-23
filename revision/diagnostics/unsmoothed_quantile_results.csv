@@ -1,0 +1,19 @@
+design,n,N,replications,method,coverage,width,coverage_mcse
+appendix_example,400,400,1000,Labelled only,0.9590,0.1944,0.0063
+appendix_example,400,400,1000,Single expert PPI,0.9460,0.2403,0.0071
+appendix_example,400,400,1000,Full-sample Quantile MOE-PPI,0.9340,0.2156,0.0079
+appendix_example,400,2000,1000,Labelled only,0.9400,0.1941,0.0075
+appendix_example,400,2000,1000,Single expert PPI,0.9520,0.1678,0.0068
+appendix_example,400,2000,1000,Full-sample Quantile MOE-PPI,0.9370,0.1576,0.0077
+appendix_example,400,8000,1000,Labelled only,0.9500,0.1933,0.0069
+appendix_example,400,8000,1000,Single expert PPI,0.9590,0.1477,0.0063
+appendix_example,400,8000,1000,Full-sample Quantile MOE-PPI,0.9410,0.1377,0.0075
+two_expert_mix,400,400,1000,Labelled only,0.9490,0.2244,0.0070
+two_expert_mix,400,400,1000,Single expert PPI,0.9400,0.2986,0.0075
+two_expert_mix,400,400,1000,Full-sample Quantile MOE-PPI,0.9530,0.2550,0.0067
+two_expert_mix,400,2000,1000,Labelled only,0.9520,0.2242,0.0068
+two_expert_mix,400,2000,1000,Single expert PPI,0.9370,0.2297,0.0077
+two_expert_mix,400,2000,1000,Full-sample Quantile MOE-PPI,0.9500,0.1768,0.0069
+two_expert_mix,400,8000,1000,Labelled only,0.9380,0.2235,0.0076
+two_expert_mix,400,8000,1000,Single expert PPI,0.9510,0.2131,0.0068
+two_expert_mix,400,8000,1000,Full-sample Quantile MOE-PPI,0.9280,0.1520,0.0082
